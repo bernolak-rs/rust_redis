@@ -1,7 +1,7 @@
 [workspace]
 members = [
-    "simple_database_lib",
-    "simple_database_ui",
+    "database_lib",
+    "database_cli",
 ]
 default-members = ["simple_database_ui"]
 resolver = "3"
