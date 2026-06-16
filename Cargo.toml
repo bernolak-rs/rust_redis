@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "simple_database_lib",
+    "simple_database_ui",
+]
+default-members = ["simple_database_ui"]
+resolver = "3"
