@@ -3,5 +3,5 @@ members = [
     "database_lib",
     "database_cli",
 ]
-default-members = ["simple_database_ui"]
+default-members = ["database_cli"]
 resolver = "3"

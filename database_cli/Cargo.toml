@@ -1,15 +1,15 @@
 [package]
-name = "simple_database_ui"
+name = "database_cli"
 version = "0.1.0"
 edition = "2024"
 
 [[bin]]
-name = "simple-database"
+name = "database_cli"
 path = "src/main.rs"
 
 [dependencies]
 clap = { version = "4.5", features = ["derive", "env"] }
 mini-redis = "0.4"
-simple_database_lib = { path = "../simple_database_lib" }
+database_lib = { path = "../database_lib" }
 tokio = { version = "1", features = ["full"] }
 utoipa = "5.5.0"

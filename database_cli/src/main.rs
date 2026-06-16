@@ -43,7 +43,7 @@ async fn main() -> mini_redis::Result<()> {
     let cli = Cli::parse();
 
     match cli.command.unwrap_or_default() {
-        Command::Serve(args) => simple_database_lib::run(&args.addr).await,
+        Command::Serve(args) => database_lib::run(&args.addr).await,
         Command::Openapi => {
             println!("{}", ApiDoc::openapi().to_pretty_json()?);
             Ok(())
